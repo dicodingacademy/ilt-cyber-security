@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Hasil lab (capture, dump, log)
+*.pcap
+*.pcapng
+*.log
+loot/
+output/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
